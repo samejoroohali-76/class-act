@@ -1,0 +1,21 @@
+.col-6 {
+    background-color: lightblue;
+}
+.col-2 {
+    background-color: yellow;
+}
+.col-4 {
+    background-color: palegreen;
+}
+.col-8 {
+    background-color: lightcoral;
+}
+.col-nd-4 {
+    background-color: antiquewhite;
+}
+.col-xl-8 {
+    background-color: lightgrey;
+}
+.col-lg-2 {
+    background-color: lightpink;
+}
